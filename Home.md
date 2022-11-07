@@ -1,4 +1,3 @@
-# wiki首页
 This wiki is only available in Simplified Chinese . [The English wiki is here](https://github.com/AUTOMATIC1111/stable-diffusion-webui/wiki) 
 
 ## Stable Diffusion webUI 中文Wiki文档(beta)
