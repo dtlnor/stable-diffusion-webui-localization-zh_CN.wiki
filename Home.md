@@ -9,7 +9,7 @@ This wiki is only available in Simplified Chinese . [The English wiki is here](h
   - 命令行参数和设置
 
 - 使用
-  - 文生图 , 图生图
+  - [文生图，图生图](文生图，图生图.md)
   - 图像放大 ,更多选项卡
   - 扩展
   - 本地化翻译
