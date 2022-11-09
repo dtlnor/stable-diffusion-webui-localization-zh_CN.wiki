@@ -15,3 +15,9 @@ This wiki is only available in Simplified Chinese . [The English wiki is here](h
   - 本地化翻译
   - 调整UI界面
   - API
+
+- 相关教程链接
+  - [AiDraw 魔导书](https://draw.dianas.cyou/)
+  - [AI绘图 元素同典](https://aiguidebook.top/)
+  - [WebUI Wiki（英语）](https://rentry.org/voldy)
+  - [画像生成AI （日语）](https://gigazine.net/news/20220907-automatic1111-stable-diffusion-webui/)
