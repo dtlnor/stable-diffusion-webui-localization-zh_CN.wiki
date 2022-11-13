@@ -18,7 +18,7 @@ This wiki is only available in Simplified Chinese . [The English wiki is here](h
   - 调整UI界面
   - API
 
-- 相关教程链接
+- 相关教程
   - [AiDraw 魔导书](https://draw.dianas.cyou/)
   - [AI绘图指南 元素法典](https://aiguidebook.top/)
   - [WebUI Wiki（英语）](https://rentry.org/voldy)
