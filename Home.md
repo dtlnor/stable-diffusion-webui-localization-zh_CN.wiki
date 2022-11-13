@@ -6,8 +6,11 @@ This wiki is only available in Simplified Chinese . [The English wiki is here](h
   - 安装
   - 本地化翻译
   - 命令行参数和设置
-  - 模型集合(ckpt)和VAE
-  - 模型(pt) [textual inversion library](https://huggingface.co/sd-concepts-library)
+  - 模型
+    - 模型集合(ckpt)和VAE
+    - 模型(pt) [textual inversion library](https://huggingface.co/sd-concepts-library)
+    - embeddings
+    - 超网络 hypernetworks
 
 - 使用
   - [文生图，图生图](文生图，图生图)
@@ -20,3 +23,5 @@ This wiki is only available in Simplified Chinese . [The English wiki is here](h
   - [AI绘图指南 元素法典](https://aiguidebook.top/)
   - [WebUI Wiki（英语）](https://rentry.org/voldy)
   - [画像生成AI （日语）](https://gigazine.net/news/20220907-automatic1111-stable-diffusion-webui/)
+
+- 相关链接
