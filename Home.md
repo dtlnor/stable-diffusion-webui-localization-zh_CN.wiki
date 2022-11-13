@@ -6,6 +6,8 @@ This wiki is only available in Simplified Chinese . [The English wiki is here](h
   - 安装
   - 本地化翻译
   - 命令行参数和设置
+  - 模型集合(ckpt)和VAE
+  - 模型(pt) [textual inversion library](https://huggingface.co/sd-concepts-library)
 
 - 使用
   - [文生图，图生图](文生图，图生图)
