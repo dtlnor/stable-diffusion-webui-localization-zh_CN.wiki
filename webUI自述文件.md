@@ -1,5 +1,5 @@
 使用[DeepL](https://www.deepl.com/translator)进行初步翻译，人工修正部分错误。
-更新时间：2022/11/14 [源文件更新时间](https://github.com/AUTOMATIC1111/stable-diffusion-webui/commits/master/README.md)
+更新时间：2022/11/14 [源文件](https://github.com/AUTOMATIC1111/stable-diffusion-webui/blob/master/README.md) [更新时间](https://github.com/AUTOMATIC1111/stable-diffusion-webui/commits/master/README.md)
 
 
 
