@@ -1,5 +1,5 @@
 使用[DeepL](https://www.deepl.com/translator)进行初步翻译，人工修正部分错误。
-更新时间：2022/11/14 [源文件](https://github.com/AUTOMATIC1111/stable-diffusion-webui/commits/master/README.md)
+更新时间：2022/11/14 [源文件更新时间](https://github.com/AUTOMATIC1111/stable-diffusion-webui/commits/master/README.md)
 
 
 
@@ -17,8 +17,8 @@
 
 - 原始的txt2img和img2img模式
 - 一键安装和运行脚本（但你仍然必须安装python和git）。
-- 画外画
-- 画中画
+- 向外绘制
+- 局部重绘
 - 颜色素描
 - 提示矩阵
 - 稳定的漫射升格
