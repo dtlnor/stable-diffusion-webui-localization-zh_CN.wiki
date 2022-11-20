@@ -3,8 +3,8 @@ This wiki is only available in Simplified Chinese . [The English wiki is here](h
 ## Stable Diffusion webUI 中文Wiki文档(beta)
 
 - 安装和部署
-  - 安装
-  - 本地化翻译
+  - 安装webUI
+  - [安装简体中文语言包](https://github.com/dtlnor/stable-diffusion-webui-localization-zh_CN#如何使用)
   - [命令行参数和设置](命令行参数和设置)
   - 模型
     - [模型集合(.ckpt)和VAE](https://rentry.org/sdmodels)下载
