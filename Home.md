@@ -8,7 +8,7 @@ This wiki is only available in Simplified Chinese . [The English wiki is here](h
   - [命令行参数和设置](命令行参数和设置)
   - 模型
     - [模型集合(.ckpt)和VAE](https://rentry.org/sdmodels)下载
-    - 模型(.pt) [textual inversion库](https://huggingface.co/sd-concepts-library),[下载](https://cyberes.github.io/stable-diffusion-textual-inversion-models/) embeddings
+    - 模型(.pt) [textual inversion库](https://huggingface.co/sd-concepts-library),embeddings[下载](https://cyberes.github.io/stable-diffusion-textual-inversion-models/)
     - 超网络 hypernetworks
 
 - 使用
