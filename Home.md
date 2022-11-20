@@ -4,7 +4,7 @@ This wiki is only available in Simplified Chinese . [The English wiki is here](h
 
 - 安装和部署
   - 安装webUI
-  - [启用简体中文语言包](https://github.com/dtlnor/stable-diffusion-webui-localization-zh_CN#如何使用)
+  - [启用简体中文语言包](https://github.com/dtlnor/stable-diffusion-webui-localization-zh_CN#如何安装)
   - [命令行参数和设置](命令行参数和设置)
   - 模型
     - [模型集合(.ckpt)和VAE](https://rentry.org/sdmodels)下载
