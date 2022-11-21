@@ -4,7 +4,7 @@ This wiki is only available in Simplified Chinese . [The English wiki is here](h
 
 - 安装和部署
   - 安装webUI
-  - [启用简体中文语言包](https://github.com/dtlnor/stable-diffusion-webui-localization-zh_CN#如何安装)  [图片版教程](https://user-images.githubusercontent.com/60730393/203066002-8b15f13f-dcf0-44f5-893f-9e89870d446e.png)
+  - [启用简体中文语言包](https://github.com/dtlnor/stable-diffusion-webui-localization-zh_CN#如何安装)  [图片](https://user-images.githubusercontent.com/60730393/203066002-8b15f13f-dcf0-44f5-893f-9e89870d446e.png)
 
   - [命令行参数和设置](命令行参数和设置)
   - 模型
