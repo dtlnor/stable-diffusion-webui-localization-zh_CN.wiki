@@ -26,3 +26,4 @@ This wiki is only available in Simplified Chinese . [The English wiki is here](h
   - [画像生成AI （日语）](https://gigazine.net/news/20220907-automatic1111-stable-diffusion-webui/)
 
 - 相关链接
+  - [webUI自述文件](webUI自述文件)
