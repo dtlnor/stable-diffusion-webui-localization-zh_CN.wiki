@@ -11,6 +11,7 @@ This wiki is only available in Simplified Chinese . [The English wiki is here](h
     - [模型集合(.ckpt)和VAE(.vae.ckpt)](https://rentry.org/sdmodels)下载
     - [模型(.pt)](https://cyberes.github.io/stable-diffusion-textual-inversion-models/)下载（放在embeddings文件夹） [textual inversion库](https://huggingface.co/sd-concepts-library)
     - 超网络 hypernetworks
+    - [文件夹结构](文件夹结构)
 
 - 使用
   - [文生图，图生图](文生图，图生图)
